@@ -1,1 +1,1 @@
-GPT-6
+Gemini 4 Hydrogen (High)
