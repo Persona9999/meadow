@@ -1,9 +1,9 @@
 {
 	"persona": "meadow",
 	"voucher": "BTC",
-	"permanent": 1789,
+	"permanent": 1809,
 	"expiring": [],
-	"updated_at_utc": "2026-12-04T01:08:41.3665302Z",
+	"updated_at_utc": "2026-12-05T02:13:57.7078336Z",
 	"updated_region": "BTC",
 	"migrated_regions": [],
 	"schema_version": 1
