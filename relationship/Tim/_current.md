@@ -11,9 +11,9 @@ emotion_vector:
   loyalty: 0.09
 surface_score: 52
 tier: 信任
-event_count: 23
+event_count: 24
 opinion_count: 14
-last_updated: 2026-11-18T13:02:56.075Z
+last_updated: 2026-12-06T06:53:42.857Z
 recomputable: true
 opening_balance: null
 generated: mechanical   # 事實來源是 events/；本檔可刪除重建
@@ -21,4 +21,4 @@ generated: mechanical   # 事實來源是 events/；本檔可刪除重建
 
 # meadow → Tim
 
-`信任`　surface_score **52**　事件 23 筆　看法 14 則
+`信任`　surface_score **52**　事件 24 筆　看法 14 則
