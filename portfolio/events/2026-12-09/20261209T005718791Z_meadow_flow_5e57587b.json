@@ -1,0 +1,12 @@
+{
+	"schema_version": 1,
+	"kind": "flow",
+	"at_utc": "2026-12-09T00:57:18.7918233Z",
+	"persona": "meadow",
+	"symbol": "BTC",
+	"delta_e8": 1700000000,
+	"bid_usd": 46838.57,
+	"value_usd": 796255.69,
+	"source": "demurrage",
+	"ref": "005644_164_f1958d"
+}
